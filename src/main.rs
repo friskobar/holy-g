@@ -5,8 +5,6 @@ use std::io::Read;
 use std::str::FromStr;
 use std::{env, fmt};
 
-use crate::TokenType::INTLITERAL;
-
 #[derive(Debug)]
 struct CompileError {
     message: String,
