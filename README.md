@@ -1,1 +1,1 @@
-The original concept of this language has been discarded, and its name is not at use in [DOMK][https://github.com/friskobar/DOMK], as an interpreted language. in the future, this repo will be used for its lsp.
+The original concept of this language has been discarded, and its name is not at use in [DOMK](https://github.com/friskobar/DOMK), as an interpreted language. in the future, this repo will be used for its lsp.
